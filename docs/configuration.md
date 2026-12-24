@@ -37,7 +37,7 @@ Your API key needs the following permissions:
 ### Option 1: Using Crossplane CLI
 
 ```bash
-kubectl crossplane install provider ghcr.io/rossigee/provider-plausible:v0.4.9
+kubectl crossplane install provider ghcr.io/rossigee/provider-plausible:v0.4.12
 ```
 
 ### Option 2: Using Kubernetes Manifest
@@ -48,9 +48,9 @@ kind: Provider
 metadata:
   name: provider-plausible
 spec:
-  package: ghcr.io/rossigee/provider-plausible:v0.4.9
+  package: ghcr.io/rossigee/provider-plausible:v0.4.12
   # Optional: specify a specific version
-  # package: ghcr.io/rossigee/provider-plausible:v0.4.9
+  # package: ghcr.io/rossigee/provider-plausible:v0.4.12
 ```
 
 Apply the manifest:

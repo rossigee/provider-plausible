@@ -124,7 +124,7 @@ The package will be at `_output/xpkg/`
 1. **Build and load image**
    ```bash
    make docker-build
-   kind load docker-image ghcr.io/rossigee/provider-plausible:v0.4.9 --name crossplane-dev
+   kind load docker-image ghcr.io/rossigee/provider-plausible:v0.4.12 --name crossplane-dev
    ```
 
 2. **Install provider**
@@ -134,7 +134,7 @@ The package will be at `_output/xpkg/`
    metadata:
      name: provider-plausible
    spec:
-     package: ghcr.io/rossigee/provider-plausible:v0.4.9
+     package: ghcr.io/rossigee/provider-plausible:v0.4.12
      packagePullPolicy: Never  # Use local image
    ```
 

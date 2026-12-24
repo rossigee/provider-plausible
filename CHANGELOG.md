@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v0.4.12] - 2026-12-25
+
+### Fixed
+- ProviderConfig reference assertion uses `*ProviderConfigReference` so namespaced managed resources (Site, Goal, and others) can connect.
+- Image `ENTRYPOINT` is now `/usr/local/bin/provider` to match the Crossplane runtime image contract.
+
+### Changed
+- Built with Go 1.27.5 (previously 1.27.4).
+- Bumped Go module dependencies. `crossplane-runtime/v2` remains on the rossigee fork `v2.5.0-dev-5`.
+- Install and example package pins now reference v0.4.12.
+
 ## [v0.4.10] - 2026-11-12
 
 ### Changed

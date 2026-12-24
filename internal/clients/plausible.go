@@ -78,9 +78,11 @@ func NewClient(cfg Config) *Client {
 func GetConfig(ctx context.Context, c client.Client, mg resource.Managed) (*Config, error) {
 	pc := &v1beta1.ProviderConfig{}
 
-	// Extract provider config reference using interface conversion
+	// Extract provider config reference using interface conversion.
+	// Namespaced managed resources return *ProviderConfigReference, not the
+	// legacy cluster-scoped *Reference type.
 	type providerConfigReferencer interface {
-		GetProviderConfigReference() *xpv1.Reference
+		GetProviderConfigReference() *xpv1.ProviderConfigReference
 	}
 
 	pcr, ok := mg.(providerConfigReferencer)
