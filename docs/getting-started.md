@@ -7,7 +7,7 @@ Guide to getting started with the provider.
 Install the provider:
 
 ```bash
-kubectl crossplane install provider ghcr.io/rossigee/provider-plausible:v0.4.9
+kubectl crossplane install provider ghcr.io/rossigee/provider-plausible:v0.4.12
 ```
 
 ## Prerequisites
